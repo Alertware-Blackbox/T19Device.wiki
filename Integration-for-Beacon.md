@@ -12,6 +12,18 @@
 
      private BeaconManager beaconManager;
      BeaconService beaconService;
+
+**Step 3:**
+
+**Implementation for Beacon Feature**
+
+Need to implement **BeaconConsumer** in your Activity class
+
+**Step 4:**
+
+Write this piece of Code within **onBeaconServiceConnect()** to get **UUID,Major Value,Minor Value** and **Distance** as follows
+
+
     
     
 

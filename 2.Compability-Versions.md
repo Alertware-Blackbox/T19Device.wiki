@@ -1,0 +1,1 @@
+This SDK is compatible for Android 6.0 (Marshmello) upto Android 10.

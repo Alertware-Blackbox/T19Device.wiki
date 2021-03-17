@@ -1,0 +1,1 @@
+**Add Broadcast Receiver mGattUpdateReceiver And get Data on OnReceive()**

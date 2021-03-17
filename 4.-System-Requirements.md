@@ -1,0 +1,3 @@
+Support for Bluetooth 4.0 on the device
+
+CPU architecture is on of the following: arm, arm64, x86, x86_64, mips, mips64.
